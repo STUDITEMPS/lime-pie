@@ -1,6 +1,6 @@
 services:
   devcontainer:
-    image: ghcr.io/studitemps/devcontainer-base:date-2026-11-16
+    image: ghcr.io/studitemps/devcontainer-base:commit-bc00ae8d4f6899a9bc2be8e0f0608a2af98a078a
 
     env_file:
       - .devcontainer/devcontainer.env
